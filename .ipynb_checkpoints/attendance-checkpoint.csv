@@ -1,0 +1,7 @@
+date,student_id,status
+01-01-24 0:00,S001,Present
+01-01-24 0:00,S002,Absent
+01-01-24 0:00,S003,Present
+02-01-24 0:00,S001,Present
+02-01-24 0:00,S002,Absent
+02-01-24 0:00,S004,Present

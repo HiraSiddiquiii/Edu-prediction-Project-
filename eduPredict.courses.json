@@ -1,0 +1,50 @@
+[{
+  "_id": {
+    "$oid": "6a32a64c99a7e53c8c786b9f"
+  },
+  "course_id": "C101",
+  "course_name": "Mathematics",
+  "enrolled_students": 150,
+  "completion_rate": 75,
+  "avg_score": 78
+},
+{
+  "_id": {
+    "$oid": "6a32a64c99a7e53c8c786ba0"
+  },
+  "course_id": "C102",
+  "course_name": "Physics",
+  "enrolled_students": 120,
+  "completion_rate": 68,
+  "avg_score": 72
+},
+{
+  "_id": {
+    "$oid": "6a32a64c99a7e53c8c786ba1"
+  },
+  "course_id": "C103",
+  "course_name": "Programming",
+  "enrolled_students": 200,
+  "completion_rate": 82,
+  "avg_score": 85
+},
+{
+  "_id": {
+    "$oid": "6a32a64c99a7e53c8c786ba2"
+  },
+  "course_id": "C104",
+  "course_name": "English",
+  "enrolled_students": 100,
+  "completion_rate": 85,
+  "avg_score": 82
+},
+{
+  "_id": {
+    "$oid": "6a32a64c99a7e53c8c786ba3"
+  },
+  "course_id": "C105",
+  "course_name": "History",
+  "enrolled_students": 90,
+  "completion_rate": 70,
+  "avg_score": 75
+}]

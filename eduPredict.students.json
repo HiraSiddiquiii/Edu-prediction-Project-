@@ -1,0 +1,120 @@
+[{
+  "_id": {
+    "$oid": "6a32a5fb99a7e53c8c786b8a"
+  },
+  "student_id": "S001",
+  "name": "Alice",
+  "attendance_percent": 95,
+  "avg_grade": 88,
+  "previous_score": 85,
+  "study_hours_week": 15,
+  "passed": "Yes"
+},
+{
+  "_id": {
+    "$oid": "6a32a5fb99a7e53c8c786b8b"
+  },
+  "student_id": "S002",
+  "name": "Bob",
+  "attendance_percent": 45,
+  "avg_grade": 62,
+  "previous_score": 58,
+  "study_hours_week": 4,
+  "passed": "No"
+},
+{
+  "_id": {
+    "$oid": "6a32a5fb99a7e53c8c786b8c"
+  },
+  "student_id": "S003",
+  "name": "Charlie",
+  "attendance_percent": 78,
+  "avg_grade": 75,
+  "previous_score": 72,
+  "study_hours_week": 10,
+  "passed": "Yes"
+},
+{
+  "_id": {
+    "$oid": "6a32a5fb99a7e53c8c786b8d"
+  },
+  "student_id": "S004",
+  "name": "Diana",
+  "attendance_percent": 30,
+  "avg_grade": 55,
+  "previous_score": 50,
+  "study_hours_week": 2,
+  "passed": "No"
+},
+{
+  "_id": {
+    "$oid": "6a32a5fb99a7e53c8c786b8e"
+  },
+  "student_id": "S005",
+  "name": "Eva",
+  "attendance_percent": 88,
+  "avg_grade": 82,
+  "previous_score": 79,
+  "study_hours_week": 12,
+  "passed": "Yes"
+},
+{
+  "_id": {
+    "$oid": "6a32a5fb99a7e53c8c786b8f"
+  },
+  "student_id": "S006",
+  "name": "Frank",
+  "attendance_percent": 50,
+  "avg_grade": 65,
+  "previous_score": 60,
+  "study_hours_week": 5,
+  "passed": "No"
+},
+{
+  "_id": {
+    "$oid": "6a32a5fb99a7e53c8c786b90"
+  },
+  "student_id": "S007",
+  "name": "Grace",
+  "attendance_percent": 92,
+  "avg_grade": 90,
+  "previous_score": 88,
+  "study_hours_week": 14,
+  "passed": "Yes"
+},
+{
+  "_id": {
+    "$oid": "6a32a5fb99a7e53c8c786b91"
+  },
+  "student_id": "S008",
+  "name": "Henry",
+  "attendance_percent": 40,
+  "avg_grade": 58,
+  "previous_score": 55,
+  "study_hours_week": 3,
+  "passed": "No"
+},
+{
+  "_id": {
+    "$oid": "6a32a5fb99a7e53c8c786b92"
+  },
+  "student_id": "S009",
+  "name": "Iris",
+  "attendance_percent": 85,
+  "avg_grade": 80,
+  "previous_score": 78,
+  "study_hours_week": 11,
+  "passed": "Yes"
+},
+{
+  "_id": {
+    "$oid": "6a32a5fb99a7e53c8c786b93"
+  },
+  "student_id": "S010",
+  "name": "Jack",
+  "attendance_percent": 35,
+  "avg_grade": 52,
+  "previous_score": 48,
+  "study_hours_week": 2,
+  "passed": "No"
+}]

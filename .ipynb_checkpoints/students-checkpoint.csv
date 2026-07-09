@@ -1,0 +1,11 @@
+student_id,name,attendance_percent,avg_grade,previous_score,study_hours_week,passed
+S001,Alice,95,88,85,15,Yes
+S002,Bob,45,62,58,4,No
+S003,Charlie,78,75,72,10,Yes
+S004,Diana,30,55,50,2,No
+S005,Eva,88,82,79,12,Yes
+S006,Frank,50,65,60,5,No
+S007,Grace,92,90,88,14,Yes
+S008,Henry,40,58,55,3,No
+S009,Iris,85,80,78,11,Yes
+S010,Jack,35,52,48,2,No

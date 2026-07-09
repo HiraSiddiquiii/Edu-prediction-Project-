@@ -1,0 +1,6 @@
+course_id,course_name,enrolled_students,completion_rate,avg_score
+C101,Mathematics,150,75,78
+C102,Physics,120,68,72
+C103,Programming,200,82,85
+C104,English,100,85,82
+C105,History,90,70,75

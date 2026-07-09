@@ -1,0 +1,12 @@
+CRITICAL: Bob attendance is 45%
+WARNING: Bob only studies 4 hours/week
+CRITICAL: Diana attendance is 30%
+CRITICAL: Diana grade is 55
+WARNING: Diana only studies 2 hours/week
+CRITICAL: Frank attendance is 50%
+CRITICAL: Henry attendance is 40%
+CRITICAL: Henry grade is 58
+WARNING: Henry only studies 3 hours/week
+CRITICAL: Jack attendance is 35%
+CRITICAL: Jack grade is 52
+WARNING: Jack only studies 2 hours/week

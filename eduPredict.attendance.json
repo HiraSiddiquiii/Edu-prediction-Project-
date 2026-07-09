@@ -1,0 +1,48 @@
+[{
+  "_id": {
+    "$oid": "6a32a63f99a7e53c8c786b97"
+  },
+  "date": "01-01-24 0:00",
+  "student_id": "S001",
+  "status": "Present"
+},
+{
+  "_id": {
+    "$oid": "6a32a63f99a7e53c8c786b98"
+  },
+  "date": "01-01-24 0:00",
+  "student_id": "S002",
+  "status": "Absent"
+},
+{
+  "_id": {
+    "$oid": "6a32a63f99a7e53c8c786b99"
+  },
+  "date": "01-01-24 0:00",
+  "student_id": "S003",
+  "status": "Present"
+},
+{
+  "_id": {
+    "$oid": "6a32a63f99a7e53c8c786b9a"
+  },
+  "date": "02-01-24 0:00",
+  "student_id": "S001",
+  "status": "Present"
+},
+{
+  "_id": {
+    "$oid": "6a32a63f99a7e53c8c786b9b"
+  },
+  "date": "02-01-24 0:00",
+  "student_id": "S002",
+  "status": "Absent"
+},
+{
+  "_id": {
+    "$oid": "6a32a63f99a7e53c8c786b9c"
+  },
+  "date": "02-01-24 0:00",
+  "student_id": "S004",
+  "status": "Present"
+}]
